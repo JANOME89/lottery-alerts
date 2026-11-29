@@ -1,9 +1,8 @@
 name: News to Telegram
 
 on:
-  schedule:
-    # 15:00 по Москве = 12:00 UTC
-    - cron: "0 12 * * *"
+  # Расписание отключено: GitHub задерживает cron на 30-90 минут.
+  # Основной запуск — локальная задача Windows "AI News Agent" в 15:00 МСК.
   workflow_dispatch:
     inputs:
       dry_run:
