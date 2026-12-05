@@ -1,8 +1,8 @@
 {
  "status": "online",
- "last_check": "2026-12-04T22:44:07+00:00",
- "last_hashrate_30m": "130103989235147.6622222222222",
- "last_hashrate_24h": "125516989614677.72",
- "last_shares": 1224,
- "minutes_since_share": 0.4
+ "last_check": "2026-12-05T03:49:51+00:00",
+ "last_hashrate_30m": "145115987993049.3155555555556",
+ "last_hashrate_24h": "131042239157516.52",
+ "last_shares": 1285,
+ "minutes_since_share": 2.5
 }
